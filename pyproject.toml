@@ -1,0 +1,20 @@
+[project]
+name = "asl"
+version = "3.12"
+description = "Arabic Sign language computer vision project"
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy (>=2.5.5,<3.0.0)",
+    "torch (>=2.15.0,<3.0.0)",
+    "torchvision (>=0.29.2,<0.30.0)",
+    "tensorflow (>=2.21.0,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
